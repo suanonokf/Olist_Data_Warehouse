@@ -42,11 +42,11 @@ class FactOrderItem(Base):
     order_id = Column(String(32), primary_key=True)
     order_item_id = Column(Integer, primary_key=True)
 
-    customer_id = Column(String(32), ForeignKey('dim_customers.customer_id'), nullable=False)
-    product_id = Column(String(32), ForeignKey('dim_products.product_id'), nullable=False)
-    seller_id = Column(String(32), ForeignKey('dim_sellers.seller_id'), nullable=False)
-    purchase_date_key = Column(Integer, ForeignKey('dim_dates.date_key'), nullable=False)
-    delivery_date_key = Column(Integer, ForeignKey('dim_dates.date_key'), nullable=False)
+    customer_id = Column(String(32), ForeignKey('dim_customers.customer_id'), nullable=False,primary_key=True)
+    product_id = Column(String(32), ForeignKey('dim_products.product_id'), nullable=False,primary_key=True)
+    seller_id = Column(String(32), ForeignKey('dim_sellers.seller_id'), nullable=False,primary_key=True)
+    purchase_date_key = Column(Integer, ForeignKey('dim_dates.date_key'), nullable=False,primary_key=True)
+    delivery_date_key = Column(Integer, ForeignKey('dim_dates.date_key'), nullable=False,primary_key=True)
 
     price = Column(Numeric(10, 2))
     freight_value = Column(Numeric(10, 2))
