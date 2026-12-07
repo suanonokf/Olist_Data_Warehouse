@@ -3,7 +3,7 @@ from sqlalchemy.engine import URL
 
 from models import Base
 
-DB_NAME = "olist_db"
+DB_NAME = "olist"
 
 def make_url(database):
     return URL.create(
