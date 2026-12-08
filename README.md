@@ -18,15 +18,13 @@ The original dataset consists of several interconnected CSV files with a relatio
 The data is transformed into a **Star Schema** to separate quantitative data (Facts) from descriptive data (Dimensions).
 
 #### Dimension Tables (`dim_`)
-- **`dim_customers`**: Unique customer attributes.
-- **`dim_sellers`**: Unique seller attributes and geographic links.
+- **`dim_customers`**: Unique customer attributes, including location details (city, state, zip code).
+- **`dim_sellers`**: Unique seller attributes, including location details (city, state, zip code).
 - **`dim_products`**: Product specifications and category names.
-- **`dim_geolocations`**: Normalized city and state mapping per zip code.
 - **`dim_dates`**: A specialized time dimension containing attributes like year, quarter, month, day, and day of week, linked via a `date_key` (YYYYMMDD).
-- **`dim_reviews`**: Unique review scores.
 
 #### Fact Table (`fact_`)
-- **`fact_order_items`**: The central table containing quantitative metrics (price, freight) and foreign keys linking to all the dimensions above.
+- **`fact_order_items`**: The central table containing quantitative metrics. It stores the `price`, `freight_value`, and `review_score` directly, while linking to dimensions via foreign keys.
 
 ---
 
@@ -49,5 +47,6 @@ The following tools were used to architect, clean, and load the data warehouse:
 2. **Transformation**: 
    - Columns were filtered and renamed to match the warehouse model.
    - A custom Date Dimension was generated from all available timestamps.
-   - Geolocation data was normalized.
+   - Location data was denormalized directly into the Customer and Seller dimensions.
+   - Review scores were integrated directly into the Fact table.
 3. **Loading**: Data was pushed to SQL Server using `to_sql`, with specific handling for `IDENTITY_INSERT` on primary keys to maintain surrogate key integrity.
