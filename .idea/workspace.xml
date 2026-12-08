@@ -6,7 +6,6 @@
   <component name="ChangeListManager">
     <list default="true" id="1ba6a48b-527e-4dab-8a84-e84b15d449fd" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/backend/data_prediction/freight_prediction_model.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/data_prediction/freight_prediction_model.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,21 +43,21 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.app.executor": "Run",
-    "Python.create_db.executor": "Run",
-    "Python.data_loading.executor": "Run",
-    "Python.delivery_prediction_model.executor": "Run",
-    "Python.freight_prediction_model.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "C:/Users/SUANON O.K Fadil/PycharmProjects/Olist_Data_Warehouse"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.app.executor&quot;: &quot;Run&quot;,
+    &quot;Python.create_db.executor&quot;: &quot;Run&quot;,
+    &quot;Python.data_loading.executor&quot;: &quot;Run&quot;,
+    &quot;Python.delivery_prediction_model.executor&quot;: &quot;Run&quot;,
+    &quot;Python.freight_prediction_model.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;fadil&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/SUANON O.K Fadil/PycharmProjects/Olist_Data_Warehouse&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\SUANON O.K Fadil\PycharmProjects\Olist_Data_Warehouse" />
