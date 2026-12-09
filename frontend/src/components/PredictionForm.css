@@ -1,0 +1,112 @@
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #C5C598; /* Lightest palette color */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-card {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    border-top: 8px solid #654D3E; /* Darkest palette color */
+}
+
+.form-card h2 {
+    color: #654D3E;
+    margin-bottom: 0.5rem;
+}
+
+.form-card p {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 2rem;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #654D3E;
+    font-weight: 600;
+}
+
+.input-group select, 
+.input-group input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid #C5C598;
+    border-radius: 8px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.input-group select:focus, 
+.input-group input:focus {
+    outline: none;
+    border-color: #8D9059; /* Mid palette color */
+}
+
+button {
+    width: 100%;
+    padding: 1rem;
+    background-color: #654D3E;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #8D9059;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.error-msg {
+    color: #d9534f;
+    background-color: #f2dede;
+    padding: 0.8rem;
+    border-radius: 8px;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+
+.result-container {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: #f9f9f9;
+    border: 2px dashed #8D9059;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.result-container span:first-child {
+    color: #654D3E;
+    font-size: 1rem;
+}
+
+.result-value {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #654D3E;
+}

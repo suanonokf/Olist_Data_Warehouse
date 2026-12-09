@@ -1,24 +1,22 @@
 import React from 'react';
-import logo from './logo.svg';
+import PredictionForm from './components/PredictionForm';
 import './App.css';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+        <div className="header-content">
+          <h1>Olist Logistics AI</h1>
+          <p>Predicting freight values with Machine Learning</p>
+        </div>
       </header>
+      <main>
+        <PredictionForm />
+      </main>
+      <footer className="App-footer">
+        <p>&copy; 2026 Olist Data Warehouse Project</p>
+      </footer>
     </div>
   );
 }

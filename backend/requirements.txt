@@ -1,0 +1,13 @@
+# Core Backend Framework
+flask
+flask-cors
+
+# Data Manipulation & Science
+pandas
+numpy
+scikit-learn
+joblib
+
+# Database Connectivity
+sqlalchemy
+pyodbc

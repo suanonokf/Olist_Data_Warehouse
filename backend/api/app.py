@@ -3,9 +3,11 @@ import pandas as pd
 import numpy as np
 from backend.data_prediction.freight_prediction_model import DeliveryPredictionModel
 import os
+from flask_cors import CORS
 
 app = Flask(__name__)
 
+CORS(app)
 
 model_wrapper = DeliveryPredictionModel()
 try:
